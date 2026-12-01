@@ -1,6 +1,9 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Image from "next/image";
+import hydrationWindow from "@/public/images/todays-hydration.png";
+import hydrationWindowDark from "@/public/images/todays-hydration-dark.png";
 import { motion, useReducedMotion } from "framer-motion";
 import {
     Activity,
@@ -269,6 +272,22 @@ export default function Features() {
                         );
                     })}
                 </div>
+
+                <article className="mt-5 grid items-center gap-8 rounded-[24px] border border-line bg-surface/80 p-6 sm:p-8 md:grid-cols-2">
+                    <div>
+                        <h3 className="font-display text-2xl font-semibold text-text-primary">Today’s Hydration</h3>
+                        <p className="mt-3 leading-relaxed text-text-secondary">
+                            Pick your usual serving for the day. With 250 mL selected, two clicks on <strong>I Drank</strong> at two reminders add up to 500 mL. Snoozing adds zero.
+                        </p>
+                        <p className="mt-4 text-sm leading-relaxed text-text-secondary">
+                            Open <strong>Today’s Hydration</strong> just below Settings in the desktop tray to see your total and last drink. Choose 150, 250, 500, or a custom amount in mL. A serving change applies to future drinks. Reset today’s total whenever you need to start over.
+                        </p>
+                    </div>
+                    <Image src={hydrationWindow} alt="AquaBuddy’s daily log showing 500 mL and the 250 mL serving selected"
+                        sizes="(min-width: 768px) 390px, 88vw" className="mx-auto h-auto w-full max-w-[390px] rounded-xl border border-line dark:hidden" />
+                    <Image src={hydrationWindowDark} alt="AquaBuddy’s daily log showing 500 mL and the 250 mL serving selected"
+                        sizes="(min-width: 768px) 390px, 88vw" className="mx-auto hidden h-auto w-full max-w-[390px] rounded-xl border border-line dark:block" />
+                </article>
 
                 {/* What's new in Version 2: Character 2 & Multi-Platform */}
                 <div className="mt-5 grid gap-5 md:grid-cols-2">

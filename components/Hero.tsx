@@ -26,9 +26,12 @@ const bubbleCopy: Record<Reaction, string> = {
 
 export default function Hero() {
     const [reaction, setReaction] = useState<Reaction>("idle");
+    const [demoTotalMl, setDemoTotalMl] = useState(0);
     const revertTimer = useRef<number | null>(null);
 
     function react(next: "drank" | "snoozed") {
+        if (reaction !== "idle") return;
+        if (next === "drank") setDemoTotalMl(total => total + 250);
         setReaction(next);
         if (revertTimer.current) window.clearTimeout(revertTimer.current);
         revertTimer.current = window.setTimeout(() => setReaction("idle"), 2600);
@@ -223,6 +226,7 @@ export default function Hero() {
                                 <button
                                     type="button"
                                     onClick={() => react("drank")}
+                                    disabled={reaction !== "idle"}
                                     className="rounded-lg bg-aqua-400 px-2.5 py-1 text-[11px] font-semibold text-on-accent transition-transform hover:scale-105 active:scale-95"
                                 >
                                     I Drank
@@ -230,12 +234,12 @@ export default function Hero() {
                                 <button
                                     type="button"
                                     onClick={() => react("snoozed")}
+                                    disabled={reaction !== "idle"}
                                     className="rounded-lg bg-surface-2 px-2.5 py-1 text-[11px] font-semibold text-text-secondary transition-transform hover:scale-105 active:scale-95"
                                 >
                                     Snooze
                                 </button>
                             </div>
-                            <p className="mt-2 text-[10px] font-medium text-text-muted">Try it — this is the real interaction.</p>
                         </motion.div>
 
                         <motion.div

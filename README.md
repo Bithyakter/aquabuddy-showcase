@@ -19,6 +19,9 @@ Instead of cold text alerts, an animated character walks onto your screen, smile
 - **"I Drank!"**: Give your companion a click when you take a drink to see a joyful celebration.
 - **"Snooze"**: In the middle of an important task or meeting? Snooze with one click and your companion will politely check back later.
 
+### 💧 Today’s Hydration
+Choose a serving size in the desktop app (150, 250, 500, or a custom amount in mL). Each **I Drank** adds one serving to your local daily total. Open **Tray → Today’s Hydration** to see the last drink, change the serving for future confirmations, or choose **Reset today… → Reset total**. Your total survives restarts and starts fresh each local day.
+
 ### 🧘 Complete Daily Wellness Breaks
 Staying healthy at your desk is about more than just water. AquaBuddy includes gentle, optional wellness pauses:
 - **Shoulder & Neck Stretches** to relieve posture tension.
@@ -38,7 +41,8 @@ AquaBuddy only checks in when you're actively using your computer. If you step a
 Visit the live showcase at **[aquabuddy-showcase.vercel.app](https://aquabuddy-showcase.vercel.app)** to:
 
 - 🎮 **Try the Live Interactive Demo**: Experience the real character animations, switch character skins, and test out the reminder bubble right in your web browser.
-- 📖 **Read the User Manual**: View our beginner-friendly, illustrated 10-page guide covering setup, daily routines, customization, and helpful wellness tips.
+- 💧 **Try Today’s Hydration**: The homepage reminder demo counts 250 mL per **I Drank**. Your desktop log stays on your computer.
+- 📖 **Read the User Manual**: Open the illustrated guide to setting up reminders, choosing a serving, checking your total, and resetting the day.
 - 💻 **Get AquaBuddy for Desktop**: Find downloads for Windows, macOS, and Linux.
 
 ---

@@ -62,7 +62,7 @@ export default function HowItWorks() {
                                             AquaBuddy Illustrated User Manual
                                         </h4>
                                         <span className="rounded-full bg-aqua-400/15 border border-aqua-400/30 px-2.5 py-0.5 text-xs font-semibold text-aqua-300">
-                                            10 Pages · PDF Guide
+                                            Illustrated PDF Guide
                                         </span>
                                     </div>
                                     <p className="mt-1.5 max-w-xl text-sm leading-relaxed text-text-secondary">
